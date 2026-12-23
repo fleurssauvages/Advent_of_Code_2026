@@ -1,0 +1,5 @@
+.venv/
+.aoc_session
+data/
+fetch_inputs.py
+.pyc
